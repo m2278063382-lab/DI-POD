@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the software release and the companion manuscript."
+title: "Task-Oriented DI-POD for Projection-ROM-Based Sparse-Sensor Damage Localization"
+type: software
+version: 0.1.0
+date-released: 2026-05-01
+license: BSD-3-Clause
+authors:
+  - family-names: Ma
+    given-names: Chenglong
+abstract: >-
+  MATLAB implementation and archived results for task-oriented DI-POD
+  reduced-basis design under sparse-sensor structural health monitoring.
+repository-code: "https://github.com/m2278063382-lab/DI-POD"
+url: "https://github.com/m2278063382-lab/DI-POD"
+keywords:
+  - structural health monitoring
+  - reduced-order model
+  - proper orthogonal decomposition
+  - sparse sensors
+  - damage localization

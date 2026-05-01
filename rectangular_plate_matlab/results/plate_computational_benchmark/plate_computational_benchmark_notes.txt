@@ -1,0 +1,63 @@
+Plate computational benchmark
+=============================
+
+Representative setting: S9 sparse-sensor layout, 3% noise, single unseen plate case.
+Offline-time definition: one-time preparation on the train/validation split.
+Online-time definition: diagnosis time for one noisy sparse-sensor case.
+Footprint definition: dominant method-specific deployable state representation.
+
+Offline summary
+---------------
+Full-order FE
+  selected size = n/a
+  offline cost  = NaN s
+  note          = No training stage; direct FE recomputation.
+
+POD
+  selected size = r = 12
+  offline cost  = 9.901608 s
+  note          = SVD on train set + validation rank scan.
+
+Task-oriented DI-POD
+  selected size = r = 9
+  offline cost  = 612.162003 s
+  note          = Greedy sparse-task basis build + validation rank scan.
+
+Sensor-library recon + MSE
+  selected size = k = 1
+  offline cost  = 3.539750 s
+  note          = Dictionary build + validation k scan.
+
+Final benchmark summary
+-----------------------
+Full-order FE
+  selected size   = n/a
+  online time     = 136.557352 ms
+  speed-up        = 1.00 x
+  footprint       = 20.926865 MB
+  selection check = n/a
+  note            = Direct FE assembly + eigensolve + DI evaluation.
+
+POD
+  selected size   = r = 12
+  online time     = 6.520336 ms
+  speed-up        = 20.94 x
+  footprint       = 0.068039 MB
+  selection check = reproduced r=12, paper r=12
+  note            = Reduced least-squares reconstruction + DI evaluation.
+
+Task-oriented DI-POD
+  selected size   = r = 9
+  online time     = 6.144921 ms
+  speed-up        = 22.22 x
+  footprint       = 0.051079 MB
+  selection check = reproduced r=9, paper r=9
+  note            = Greedy sparse-task basis, same online solve size as POD.
+
+Sensor-library recon + MSE
+  selected size   = k = 1
+  online time     = 5.963728 ms
+  speed-up        = 22.90 x
+  footprint       = 0.619217 MB
+  selection check = reproduced k=1, paper k=1
+  note            = Dictionary lookup + weighted snapshot averaging.

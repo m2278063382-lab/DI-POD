@@ -1,0 +1,12 @@
+*.asv
+slprj/
+backup_snapshots/
+__pycache__/
+*.pyc
+paper_draft/rendered_pages/
+paper_draft/review_render*/
+paper_draft/_docx_check/
+paper_draft/_docx_check.zip
+paper_draft/major_revision_item1_decision.md
+DI-POD.docx
+SCHM_Structural_Control_Health_Monitoring_Chinese_Final.docx

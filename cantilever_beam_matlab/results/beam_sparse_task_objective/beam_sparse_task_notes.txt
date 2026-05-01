@@ -1,0 +1,95 @@
+Beam sparse-task objective comparison
+====================================
+
+Sparse sensor layout: S5
+Beam patch metric: DI-weighted local mass around true damage
+Validation sparse noise levels: [0 0.03]
+Validation sparse repeats (for noisy cases): 20
+Test noisy repeat count: 20
+Main reported noisy case: 3.0%
+
+Sparse objective weights
+  wSparseDI    = 1.000
+  wSparseSoft  = 1.000
+  wSparsePatch = 1.000
+
+Validation best rank summary
+----------------------------
+POD
+  best rank                  = 10
+  validation score           = 2.640387
+  validation sparse DI       = 1.577035
+  validation sparse soft     = 0.227500
+  validation sparse patch proximity = 0.164148
+  validation sparse patchPM2        = 0.000000
+
+DI-POD sparse-recon
+  best rank                  = 7
+  validation score           = 2.357544
+  validation sparse DI       = 1.400433
+  validation sparse soft     = 0.184322
+  validation sparse patch proximity = 0.227210
+  validation sparse patchPM2        = 0.000000
+
+DI-POD sparse-task no-patch
+  best rank                  = 7
+  validation score           = 2.329274
+  validation sparse DI       = 1.386652
+  validation sparse soft     = 0.183335
+  validation sparse patch proximity = 0.240714
+  validation sparse patchPM2        = 0.000000
+
+DI-POD sparse-task full
+  best rank                  = 7
+  validation score           = 2.329278
+  validation sparse DI       = 1.386653
+  validation sparse soft     = 0.183335
+  validation sparse patch proximity = 0.240710
+  validation sparse patchPM2        = 0.000000
+
+Main comparison at automatic best rank
+--------------------------------------
+POD
+  best rank                  = 10
+  full DI error              = 1.957615
+  full soft location error   = 0.089025
+  full patch proximity       = 0.511180
+  full patchPM2 accuracy     = 0.050000
+  sparse DI error            = 1.529627 +/- 0.006477
+  sparse soft location       = 0.197367 +/- 0.003957
+  sparse patch proximity     = 0.276511 +/- 0.001604
+  sparse patchPM2 accuracy   = 0.000000 +/- 0.000000
+
+DI-POD sparse-recon
+  best rank                  = 7
+  full DI error              = 1.729599
+  full soft location error   = 0.201409
+  full patch proximity       = 0.275727
+  full patchPM2 accuracy     = 0.000000
+  sparse DI error            = 1.380083 +/- 0.000002
+  sparse soft location       = 0.195833 +/- 0.000000
+  sparse patch proximity     = 0.290152 +/- 0.000004
+  sparse patchPM2 accuracy   = 0.000000 +/- 0.000000
+
+DI-POD sparse-task no-patch
+  best rank                  = 7
+  full DI error              = 1.773174
+  full soft location error   = 0.268298
+  full patch proximity       = 0.256468
+  full patchPM2 accuracy     = 0.000000
+  sparse DI error            = 1.367368 +/- 0.000002
+  sparse soft location       = 0.195833 +/- 0.000000
+  sparse patch proximity     = 0.304361 +/- 0.000007
+  sparse patchPM2 accuracy   = 0.000000 +/- 0.000000
+
+DI-POD sparse-task full
+  best rank                  = 7
+  full DI error              = 1.773174
+  full soft location error   = 0.268298
+  full patch proximity       = 0.256468
+  full patchPM2 accuracy     = 0.000000
+  sparse DI error            = 1.367366 +/- 0.000002
+  sparse soft location       = 0.195833 +/- 0.000000
+  sparse patch proximity     = 0.304364 +/- 0.000007
+  sparse patchPM2 accuracy   = 0.000000 +/- 0.000000
+

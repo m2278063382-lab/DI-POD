@@ -1,0 +1,5 @@
+method,representative_setting,selected_model_size,offline_cost_s,online_time_ms,speedup_vs_full_order,footprint_MB,selection_check,note
+Full-order FE,"S9, 3% noise",n/a,NaN,136.55735155,1,20.9268646240234,"n/a","Direct FE assembly + eigensolve + DI evaluation."
+POD,"S9, 3% noise",r = 12,9.9016084,6.52033585916667,20.9433002378274,0.0680389404296875,"reproduced r=12, paper r=12","Reduced least-squares reconstruction + DI evaluation."
+Task-oriented DI-POD,"S9, 3% noise",r = 9,612.162003,6.14492085916667,22.2228006966584,0.0510787963867188,"reproduced r=9, paper r=9","Greedy sparse-task basis, same online solve size as POD."
+Sensor-library recon + MSE,"S9, 3% noise",k = 1,3.5397499,5.96372752583333,22.8979863614608,0.619216918945312,"reproduced k=1, paper k=1","Dictionary lookup + weighted snapshot averaging."

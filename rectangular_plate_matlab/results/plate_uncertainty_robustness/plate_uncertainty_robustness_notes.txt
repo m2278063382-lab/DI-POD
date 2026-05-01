@@ -1,0 +1,34 @@
+Plate uncertainty robustness
+============================
+
+Fixed nominal bases are tested on mismatched test data.
+Sensor layout: S9. Measurement noise: 3.0%. Repeats: 20.
+
+Scenarios
+  Nominal model | group = nominal | E scale = 1.000 | h scale = 1.000 | boundary scale = 1.000 | sensor gain scale = 1.000 | modal corr = 0.000 | modal mix = 0.000 | mode-freq noise = 0.000 | gap tol = 0.000 | force swap = 0 | missing modes = 0 | sensor bias x/y = 0.000 / 0.000
+  E -5% mismatch | group = E mismatch | E scale = 0.950 | h scale = 1.000 | boundary scale = 1.000 | sensor gain scale = 1.000 | modal corr = 0.000 | modal mix = 0.000 | mode-freq noise = 0.000 | gap tol = 0.000 | force swap = 0 | missing modes = 0 | sensor bias x/y = 0.000 / 0.000
+  E +5% mismatch | group = E mismatch | E scale = 1.050 | h scale = 1.000 | boundary scale = 1.000 | sensor gain scale = 1.000 | modal corr = 0.000 | modal mix = 0.000 | mode-freq noise = 0.000 | gap tol = 0.000 | force swap = 0 | missing modes = 0 | sensor bias x/y = 0.000 / 0.000
+  h -5% mismatch | group = h mismatch | E scale = 1.000 | h scale = 0.950 | boundary scale = 1.000 | sensor gain scale = 1.000 | modal corr = 0.000 | modal mix = 0.000 | mode-freq noise = 0.000 | gap tol = 0.000 | force swap = 0 | missing modes = 0 | sensor bias x/y = 0.000 / 0.000
+  h +5% mismatch | group = h mismatch | E scale = 1.000 | h scale = 1.050 | boundary scale = 1.000 | sensor gain scale = 1.000 | modal corr = 0.000 | modal mix = 0.000 | mode-freq noise = 0.000 | gap tol = 0.000 | force swap = 0 | missing modes = 0 | sensor bias x/y = 0.000 / 0.000
+  Nonuniform x-gradient stiffness (+/-20%) | group = nonuniform stiffness | E scale = 1.000 | h scale = 1.000 | boundary scale = 1.000 | sensor gain scale = 1.000 | modal corr = 0.000 | modal mix = 0.000 | mode-freq noise = 0.000 | gap tol = 0.000 | force swap = 0 | missing modes = 0 | sensor bias x/y = 0.000 / 0.000
+  Boundary stiffness -20% | group = boundary mismatch | E scale = 1.000 | h scale = 1.000 | boundary scale = 0.800 | sensor gain scale = 1.000 | modal corr = 0.000 | modal mix = 0.000 | mode-freq noise = 0.000 | gap tol = 0.000 | force swap = 0 | missing modes = 0 | sensor bias x/y = 0.000 / 0.000
+  Random loss of one S9 sensor | group = sensor anomaly | E scale = 1.000 | h scale = 1.000 | boundary scale = 1.000 | sensor gain scale = 1.000 | modal corr = 0.000 | modal mix = 0.000 | mode-freq noise = 0.000 | gap tol = 0.000 | force swap = 0 | missing modes = 0 | sensor bias x/y = 0.000 / 0.000
+  Random one-sensor gain +20% | group = sensor anomaly | E scale = 1.000 | h scale = 1.000 | boundary scale = 1.000 | sensor gain scale = 1.200 | modal corr = 0.000 | modal mix = 0.000 | mode-freq noise = 0.000 | gap tol = 0.000 | force swap = 0 | missing modes = 0 | sensor bias x/y = 0.000 / 0.000
+  Modal shape ID error (spatially correlated) | group = modal identification | E scale = 1.000 | h scale = 1.000 | boundary scale = 1.000 | sensor gain scale = 1.000 | modal corr = 0.050 | modal mix = 0.030 | mode-freq noise = 0.000 | gap tol = 0.000 | force swap = 0 | missing modes = 0 | sensor bias x/y = 0.000 / 0.000
+  Adjacent-mode mismatch from frequency perturbation | group = modal identification | E scale = 1.000 | h scale = 1.000 | boundary scale = 1.000 | sensor gain scale = 1.000 | modal corr = 0.000 | modal mix = 0.000 | mode-freq noise = 0.020 | gap tol = 0.040 | force swap = 1 | missing modes = 0 | sensor bias x/y = 0.000 / 0.000
+  Missing identified mode | group = modal identification | E scale = 1.000 | h scale = 1.000 | boundary scale = 1.000 | sensor gain scale = 1.000 | modal corr = 0.000 | modal mix = 0.020 | mode-freq noise = 0.000 | gap tol = 0.000 | force swap = 0 | missing modes = 1 | sensor bias x/y = 0.000 / 0.000
+  Sensor location bias (+/-5%) | group = sensor anomaly | E scale = 1.000 | h scale = 1.000 | boundary scale = 1.000 | sensor gain scale = 1.000 | modal corr = 0.000 | modal mix = 0.000 | mode-freq noise = 0.000 | gap tol = 0.000 | force swap = 0 | missing modes = 0 | sensor bias x/y = 0.050 / 0.050
+  Sensor location bias (+/-5%) + one-sensor gain +20% | group = sensor anomaly | E scale = 1.000 | h scale = 1.000 | boundary scale = 1.000 | sensor gain scale = 1.200 | modal corr = 0.000 | modal mix = 0.000 | mode-freq noise = 0.000 | gap tol = 0.000 | force swap = 0 | missing modes = 0 | sensor bias x/y = 0.050 / 0.050
+  Composite OMA-like identification chain | group = OMA-like chain | E scale = 1.000 | h scale = 1.000 | boundary scale = 1.000 | sensor gain scale = 1.150 | modal corr = 0.040 | modal mix = 0.040 | mode-freq noise = 0.015 | gap tol = 0.035 | force swap = 1 | missing modes = 1 | sensor bias x/y = 0.040 / 0.040
+
+Methods and validation-best ranks
+  POD | source = POD | rank = 7
+  DI-POD sparse-recon | source = DI-POD sparse-recon | rank = 9
+  DI-POD sparse-task no-patch | source = DI-POD sparse-task wPatch=0.00 | rank = 9
+  DI-POD sparse-task wPatch=0.25 | source = DI-POD sparse-task wPatch=0.25 | rank = 9
+
+Note: a uniform E perturbation changes eigenfrequencies but not mode shapes for this linear undamped model, so it is expected to be a weak stress test for mode-shape-only localization.
+Note: the one-sensor gain-bias case applies the same repeat-seeded biased channel across methods within each repeat so that the comparison stays paired rather than conflating method changes with different sensor anomalies.
+Note: the upgraded modal-identification protocol separates spatially correlated mode-shape contamination, adjacent-mode misassignment induced by frequency perturbation, missing-mode stress, and a composite OMA-like chain.
+Note: the sensor-location cases apply a repeat-seeded global offset to the S9 coordinates and then remap the sensors to the nearest plate displacement DOFs.
+Note: the joint sensor anomaly and OMA-chain cases apply both coordinate bias and one-channel gain bias within the same repeat so that deployment-side sensing error is represented together with modal-identification error.

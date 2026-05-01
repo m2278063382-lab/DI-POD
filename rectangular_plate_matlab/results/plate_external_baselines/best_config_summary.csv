@@ -1,0 +1,8 @@
+method,short_name,family,decode_mode,best_rank_validation,selected_lambda,selected_k,validation_score,validation_sparse_di_mean,validation_sparse_soft_location_mean,validation_sparse_patch_accuracy_mean,validation_sparse_recon_err_mean
+POD,POD,projection ROM,projection,12,NaN,NaN,2.40944858363828,1.12211845099482,0.287330132643459,0,0.611209202518977
+Curv-POD,Curv-POD,enhanced ROM,projection,12,0.03,NaN,2.40858105694453,1.12361171852322,0.284969338421309,0,0.57339337599958
+Sensor-library recon + MSE,SensorLib + MSE,direct SHM baseline,reconstruction,0,NaN,1,2.2404947859022,1.10429400466479,0.219534114570746,0.0833333333333334,0.0117339579469165
+Sensor-library direct DI,SensorLib + direct DI,direct SHM baseline,direct_di,0,NaN,5,1.94548096639593,0.873707278233494,0.155107021495767,0.0833333333333333,0.0103413681839225
+DI-POD sparse-recon,DI-POD recon,DI-POD family,projection,8,NaN,NaN,1.6549617202679,0.96046461084414,0.147274887201539,0.452777777777778,0.0662740138408357
+Task-oriented DI-POD,Task DI-POD,DI-POD family,projection,9,NaN,NaN,1.52378895934744,0.998396564929521,0.158725727751256,0.633333333333333,0.0468126795448244
+Task-oriented DI-POD + patch term,Task DI-POD + patch,DI-POD family,projection,8,NaN,NaN,1.67058510771182,1.04752395592722,0.161950040673493,0.538888888888889,0.0306598157185812

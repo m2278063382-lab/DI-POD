@@ -1,0 +1,132 @@
+Plate sparse-task objective comparison
+======================================
+
+Sparse sensor layout: S9
+Validation sparse noise levels: [0 0.03]
+Validation sparse repeats (for noisy cases): 20
+Test noisy repeat count: 20
+Main reported noisy case: 3.0%
+
+Sparse objective weights
+  wSparseDI    = 1.000
+  wSparseSoft  = 1.000
+  wSparsePatch = 1.000
+
+Scanned sparse-task wPatch values: [0 0.25 0.5 0.75 1]
+
+Validation best rank summary
+----------------------------
+POD
+  best rank                 = 12
+  validation score          = 2.472585
+  validation sparse DI      = 1.135222
+  validation sparse soft    = 0.337363
+  validation sparse patch   = 0.000000
+
+DI-POD sparse-recon
+  best rank                 = 7
+  validation score          = 1.915452
+  validation sparse DI      = 1.155500
+  validation sparse soft    = 0.154396
+  validation sparse patch   = 0.394444
+
+DI-POD sparse-task wPatch=0.00
+  best rank                 = 11
+  validation score          = 1.203914
+  validation sparse DI      = 1.005049
+  validation sparse soft    = 0.198865
+  validation sparse patch   = 0.338889
+
+DI-POD sparse-task wPatch=0.25
+  best rank                 = 10
+  validation score          = 1.364360
+  validation sparse DI      = 1.055545
+  validation sparse soft    = 0.194231
+  validation sparse patch   = 0.541667
+
+DI-POD sparse-task wPatch=0.50
+  best rank                 = 8
+  validation score          = 1.485519
+  validation sparse DI      = 1.051049
+  validation sparse soft    = 0.195581
+  validation sparse patch   = 0.522222
+
+DI-POD sparse-task wPatch=0.75
+  best rank                 = 10
+  validation score          = 1.615481
+  validation sparse DI      = 1.056660
+  validation sparse soft    = 0.198404
+  validation sparse patch   = 0.519444
+
+DI-POD sparse-task wPatch=1.00
+  best rank                 = 8
+  validation score          = 1.733221
+  validation sparse DI      = 1.050870
+  validation sparse soft    = 0.196240
+  validation sparse patch   = 0.513889
+
+Main comparison at automatic best rank
+--------------------------------------
+POD
+  best rank                 = 12
+  full DI error             = 1.293083
+  full soft location error  = 0.146127
+  full patch accuracy       = 0.238095
+  sparse DI error           = 1.047900 +/- 0.010841
+  sparse soft location      = 0.264367 +/- 0.018875
+  sparse patch accuracy     = 0.045238 +/- 0.036150
+
+DI-POD sparse-recon
+  best rank                 = 7
+  full DI error             = 1.918150
+  full soft location error  = 0.236553
+  full patch accuracy       = 0.190476
+  sparse DI error           = 1.268580 +/- 0.048751
+  sparse soft location      = 0.393483 +/- 0.023178
+  sparse patch accuracy     = 0.076190 +/- 0.047368
+
+DI-POD sparse-task wPatch=0.00
+  best rank                 = 11
+  full DI error             = 1.304555
+  full soft location error  = 0.164717
+  full patch accuracy       = 0.476190
+  sparse DI error           = 1.085685 +/- 0.007262
+  sparse soft location      = 0.326303 +/- 0.002194
+  sparse patch accuracy     = 0.095238 +/- 0.015450
+
+DI-POD sparse-task wPatch=0.25
+  best rank                 = 10
+  full DI error             = 1.355383
+  full soft location error  = 0.164414
+  full patch accuracy       = 0.428571
+  sparse DI error           = 1.132775 +/- 0.013378
+  sparse soft location      = 0.350839 +/- 0.023312
+  sparse patch accuracy     = 0.092857 +/- 0.050003
+
+DI-POD sparse-task wPatch=0.50
+  best rank                 = 8
+  full DI error             = 1.797196
+  full soft location error  = 0.192661
+  full patch accuracy       = 0.428571
+  sparse DI error           = 1.133535 +/- 0.002141
+  sparse soft location      = 0.340396 +/- 0.002786
+  sparse patch accuracy     = 0.069048 +/- 0.042240
+
+DI-POD sparse-task wPatch=0.75
+  best rank                 = 10
+  full DI error             = 1.355383
+  full soft location error  = 0.164414
+  full patch accuracy       = 0.428571
+  sparse DI error           = 1.133021 +/- 0.018274
+  sparse soft location      = 0.353422 +/- 0.021522
+  sparse patch accuracy     = 0.076190 +/- 0.047368
+
+DI-POD sparse-task wPatch=1.00
+  best rank                 = 8
+  full DI error             = 1.797196
+  full soft location error  = 0.192661
+  full patch accuracy       = 0.428571
+  sparse DI error           = 1.131722 +/- 0.002775
+  sparse soft location      = 0.339956 +/- 0.003265
+  sparse patch accuracy     = 0.090476 +/- 0.053296
+

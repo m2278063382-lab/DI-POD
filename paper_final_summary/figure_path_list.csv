@@ -1,0 +1,11 @@
+figure_id,recommended_caption,usage,file_path,exists
+Fig. 1,Validation rank selection for final plate methods,Main text,../rectangular_plate_matlab/results/plate_final_robustness/paper_rank_selection_final_methods.png,1
+Fig. 2,Case-wise predicted-center distance CDF and boxplot under S9 and 3% noise,Main text,../rectangular_plate_matlab/results/plate_final_robustness/paper_center_distance_cdf_boxplot.png,1
+Fig. 3,Representative case-wise DI-field comparison across plate ROM methods,Main text,../rectangular_plate_matlab/results/plate_final_robustness/paper_plate_casewise_method_comparison.png,1
+Fig. 4,Sensor/noise robustness: S4/S9/S16 and 1%/3%/5%,Main text,../rectangular_plate_matlab/results/plate_final_robustness/paper_noise_sensor_robustness_mean_std.png,1
+Fig. 5,Plate model-mismatch and sensor-anomaly robustness,Main text,../rectangular_plate_matlab/results/plate_uncertainty_robustness/plate_uncertainty_robustness_mean_std.png,1
+Fig. 6,wSparsePatch sensitivity for plate sparse-task objective,Ablation/support,../rectangular_plate_matlab/results/plate_sparse_task_objective/wpatch_sensitivity_auto_rank.png,1
+Fig. S1,Plate soft-location cloud and density heatmap under S9 and 3% noise,Supplement,../rectangular_plate_matlab/results/plate_final_robustness/paper_plate_location_cloud_s9_noise3_wpatch025.png,1
+Fig. S2,Beam validation rank selection,Supplement,../cantilever_beam_matlab/results/beam_sparse_task_objective/beam_validation_rank_scores.png,1
+Fig. S3,Beam S5 and 3% sparse-sensor comparison,Supplement,../cantilever_beam_matlab/results/beam_sparse_task_objective/beam_sparse_task_s5_noise3_comparison.png,1
+Fig. S4,Beam full-field projection comparison,Supplement,../cantilever_beam_matlab/results/beam_sparse_task_objective/beam_sparse_task_full_projection_comparison.png,1

@@ -1,0 +1,12 @@
+| Figure | Usage | Caption | File | Exists |
+| --- | --- | --- | --- | --- |
+| Fig. 1 | Main text | Validation rank selection for final plate methods | [paper_rank_selection_final_methods.png](../rectangular_plate_matlab/results/plate_final_robustness/paper_rank_selection_final_methods.png) | true |
+| Fig. 2 | Main text | Case-wise predicted-center distance CDF and boxplot under S9 and 3% noise | [paper_center_distance_cdf_boxplot.png](../rectangular_plate_matlab/results/plate_final_robustness/paper_center_distance_cdf_boxplot.png) | true |
+| Fig. 3 | Main text | Representative case-wise DI-field comparison across plate ROM methods | [paper_plate_casewise_method_comparison.png](../rectangular_plate_matlab/results/plate_final_robustness/paper_plate_casewise_method_comparison.png) | true |
+| Fig. 4 | Main text | Sensor/noise robustness: S4/S9/S16 and 1%/3%/5% | [paper_noise_sensor_robustness_mean_std.png](../rectangular_plate_matlab/results/plate_final_robustness/paper_noise_sensor_robustness_mean_std.png) | true |
+| Fig. 5 | Main text | Plate model-mismatch and sensor-anomaly robustness | [plate_uncertainty_robustness_mean_std.png](../rectangular_plate_matlab/results/plate_uncertainty_robustness/plate_uncertainty_robustness_mean_std.png) | true |
+| Fig. 6 | Ablation/support | wSparsePatch sensitivity for plate sparse-task objective | [wpatch_sensitivity_auto_rank.png](../rectangular_plate_matlab/results/plate_sparse_task_objective/wpatch_sensitivity_auto_rank.png) | true |
+| Fig. S1 | Supplement | Plate soft-location cloud and density heatmap under S9 and 3% noise | [paper_plate_location_cloud_s9_noise3_wpatch025.png](../rectangular_plate_matlab/results/plate_final_robustness/paper_plate_location_cloud_s9_noise3_wpatch025.png) | true |
+| Fig. S2 | Supplement | Beam validation rank selection | [beam_validation_rank_scores.png](../cantilever_beam_matlab/results/beam_sparse_task_objective/beam_validation_rank_scores.png) | true |
+| Fig. S3 | Supplement | Beam S5 and 3% sparse-sensor comparison | [beam_sparse_task_s5_noise3_comparison.png](../cantilever_beam_matlab/results/beam_sparse_task_objective/beam_sparse_task_s5_noise3_comparison.png) | true |
+| Fig. S4 | Supplement | Beam full-field projection comparison | [beam_sparse_task_full_projection_comparison.png](../cantilever_beam_matlab/results/beam_sparse_task_objective/beam_sparse_task_full_projection_comparison.png) | true |

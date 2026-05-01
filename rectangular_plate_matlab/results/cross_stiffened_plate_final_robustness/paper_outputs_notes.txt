@@ -1,0 +1,19 @@
+Plate final robustness outputs
+==============================
+
+Final sparse-task patch weight: wSparsePatch = 0.25
+Sensor layouts: S4, S9, S16
+Noise levels: [0.01 0.03 0.05]
+Noisy repeats per condition: 20
+
+Engineering-facing localization metrics:
+  - Top-1 patch hit rate = DI peak falls inside the true patch.
+  - Top-3 patch hit rate = any of the 3 largest DI elements falls inside the true patch.
+  - Center distance = soft/centroid prediction distance to the true damage center.
+  - Center-in-neighborhood rate = soft center falls in the true patch bounding box expanded by one element.
+
+Final methods and validation-best ranks
+  POD | source name = POD | rank = 12
+  DI-POD sparse-recon | source name = DI-POD sparse-recon | rank = 7
+  DI-POD sparse-task no-patch | source name = DI-POD sparse-task wPatch=0.00 | rank = 11
+  DI-POD sparse-task wPatch=0.25 | source name = DI-POD sparse-task wPatch=0.25 | rank = 10

@@ -1,0 +1,5 @@
+Metric,POD,DIPOD,ImprovementPercent
+Mean DI error,1.6909 +/- 0.0141,1.3804 +/- 0.0000,18.3597201288905
+Mean soft location error,0.3009 +/- 0.0056,0.1958 +/- 0.0000,34.9276534209727
+Mean argmax location error,0.3422 +/- 0.0182,0.1958 +/- 0.0000,42.7666829030687
+PM2 localization accuracy,0.0000 +/- 0.0000,0.0000 +/- 0.0000,0

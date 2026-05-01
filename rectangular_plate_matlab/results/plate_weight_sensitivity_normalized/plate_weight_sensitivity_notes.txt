@@ -1,0 +1,33 @@
+Plate DI-POD weight sensitivity summary
+======================================
+
+Fixed settings:
+  targetRank = 12
+  softLocPower = 4
+  focus sensor layout = S9
+  focus noise = 3%
+
+Best config by combined score:
+  wSoftLoc = 1.000
+  wCurv    = 0.050
+  wSparse  = 0.100
+  combined score = 0.225871
+
+Best config test metrics:
+  full DI error                = 1.113471
+  full soft location error     = 0.113669
+  full patch accuracy          = 0.333333
+  sparse DI error              = 1.162526
+  sparse soft location error   = 0.250069
+  sparse patch accuracy        = 0.142857
+
+Improvement vs POD at targetRank = 12:
+  full DI improvement          = 6.70%
+  full softLoc improvement     = 0.63%
+  sparse DI improvement        = -4.12%
+  sparse softLoc improvement   = 0.55%
+
+Effective interval from top 20% configs:
+  wSoftLoc in [0.000, 1.000]
+  wCurv    in [0.000, 0.200]
+  wSparse  in [0.000, 0.200]
